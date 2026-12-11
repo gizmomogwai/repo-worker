@@ -1,5 +1,5 @@
 name "worker"
-version "0.0.6"
+version "0.0.7"
 description "More comfort for https://android.googlesource.com/tools/repo"
 authors "Christian Koestlin"
 copyright "Copyright (c) 2016, Christian Koestlin"
@@ -18,7 +18,7 @@ configuration "application" {
   targetType "executable"
   targetPath "out/main"
 
-  preGenerateCommands "$DUB run packageinfo || packageinfo"
+  preGenerateCommands "$DUB run packageinfo || printf '\\033[31mWarning: cannot run packageinfo, using checked-in out/generated/packageinfo/packageinfo.d\\033[0m\\n' >&2"
 
   sourcePaths "source" "out/generated/packageinfo"
   importPaths "source" "out/generated/packageinfo"
@@ -39,5 +39,5 @@ configuration "unittest" {
   mainSourceFile "source/testsuite.d"
   excludedSourceFiles "source/app.d"
 
-   postRunCommands "$DUB run lst2errormessages || true"
+  postRunCommands "$DUB run lst2errormessages || true"
 }

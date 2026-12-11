@@ -16,31 +16,31 @@
         "type": "github"
       }
     },
-    "packageinfo": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796992933,
-        "narHash": "sha256-iRmXQ2rNl+24ACy05fpDQ0JC+dYDLiALaNZnclqI6Wc=",
-        "owner": "gizmomogwai",
-        "repo": "packageinfo",
-        "rev": "d29f4a3ea62faca301c39ea4a6e0644bc86fab1b",
-        "type": "github"
-      },
-      "original": {
-        "owner": "gizmomogwai",
-        "repo": "packageinfo",
-        "type": "github"
-      }
-    },
+     "packageinfo": {
+       "inputs": {
+         "nixpkgs": [
+           "nixpkgs"
+         ]
+       },
+       "locked": {
+         "lastModified": 1796992933,
+         "narHash": "sha256-iRmXQ2rNl+24ACy05fpDQ0JC+dYDLiALaNZnclqI6Wc=",
+         "owner": "gizmomogwai",
+         "repo": "packageinfo",
+         "rev": "d29f4a3ea62faca301c39ea4a6e0644bc86fab1b",
+         "type": "github"
+       },
+       "original": {
+         "owner": "gizmomogwai",
+         "repo": "packageinfo",
+         "type": "github"
+       }
+     },
     "root": {
       "inputs": {
-        "nixpkgs": "nixpkgs",
-        "packageinfo": "packageinfo"
-      }
+      "nixpkgs": "nixpkgs",
+      "packageinfo": "packageinfo"
+    }
     }
   },
   "root": "root",
