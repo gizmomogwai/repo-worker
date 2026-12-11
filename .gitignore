@@ -13,3 +13,4 @@ out
 /key.log
 *.lst
 result
+out/generated

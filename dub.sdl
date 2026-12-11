@@ -1,4 +1,5 @@
 name "worker"
+version "0.0.6"
 description "More comfort for https://android.googlesource.com/tools/repo"
 authors "Christian Koestlin"
 copyright "Copyright (c) 2016, Christian Koestlin"
@@ -38,9 +39,5 @@ configuration "unittest" {
   mainSourceFile "source/testsuite.d"
   excludedSourceFiles "source/app.d"
 
-  preGenerateCommands "$DUB run packageinfo || packageinfo"
-  sourcePaths "source" "out/generated/packageinfo"
-  importPaths "source" "out/generated/packageinfo"
-
-  postRunCommands "$DUB run lst2errormessages || true"
+   postRunCommands "$DUB run lst2errormessages || true"
 }
