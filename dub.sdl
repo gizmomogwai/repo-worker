@@ -17,7 +17,7 @@ configuration "application" {
   targetType "executable"
   targetPath "out/main"
 
-  preGenerateCommands "$DUB run packageinfo || printf '\\033[31mWarning: cannot run packageinfo, using checked-in out/generated/packageinfo/packageinfo.d\\033[0m\\n' >&2"
+  preGenerateCommands "$DUB run packageinfo || packageinfo"
 
   sourcePaths "source" "out/generated/packageinfo"
   importPaths "source" "out/generated/packageinfo"
@@ -38,9 +38,9 @@ configuration "unittest" {
   mainSourceFile "source/testsuite.d"
   excludedSourceFiles "source/app.d"
 
-  preGenerateCommands "$DUB run packageinfo"
-  sourcePaths "source" "out/generated/"
-  importPaths "source" "out/generated/"
+  preGenerateCommands "$DUB run packageinfo || packageinfo"
+  sourcePaths "source" "out/generated/packageinfo"
+  importPaths "source" "out/generated/packageinfo"
 
   postRunCommands "$DUB run lst2errormessages || true"
 }
